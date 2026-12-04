@@ -1,0 +1,2 @@
+﻿collection_id,collection_name,platform,start_date,end_date,total_stories,time_series_rows,source_count,sample_story_count,sample_limit,extraction_status
+186572516,U.S. Top Sources 2018,online_news,2021-01-01,2026-12-04,10854232,2164,87,1000,1000,SUCCESS

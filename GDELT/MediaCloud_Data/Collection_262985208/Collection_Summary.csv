@@ -1,0 +1,2 @@
+﻿collection_id,collection_name,platform,start_date,end_date,total_stories,time_series_rows,source_count,sample_story_count,sample_limit,extraction_status
+262985208,US Most Visited News Online (Jan 2024),online_news,2021-01-01,2026-12-04,9203899,2164,23,1000,1000,SUCCESS

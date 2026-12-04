@@ -1,0 +1,2 @@
+﻿collection_id,collection_name,platform,start_date,end_date,total_stories,time_series_rows,source_count,sample_story_count,sample_limit,extraction_status
+38379429,United States - State & Local,online_news,2021-01-01,2026-12-04,73126798,2164,9035,1000,1000,SUCCESS
