@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+
+# Environment variables and credentials
+GDELT/.env
+*.pem
+
+# Raw datasets
+Data_6M/*.csv
+Data_6M/*.xlsx
+
+# Temporary files
+.DS_Store
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
